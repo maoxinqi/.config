@@ -1,0 +1,98 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "icon_theme": "Catppuccin Macchiato",
+  "ssh_connections": [
+    {
+      "host": "9.134.40.151",
+      "args": [],
+      "projects": [
+        {
+          "paths": [
+            "/data/home/maoxinqi/code/aov"
+          ]
+        },
+        {
+          "paths": [
+            "/data/home/maoxinqi/code/ipstScript"
+          ]
+        },
+        {
+          "paths": [
+            "/data/home/maoxinqi/code/ngr"
+          ]
+        },
+        {
+          "paths": [
+            "/data/home/maoxinqi/code/ngr/ngr_ss_robot/./"
+          ]
+        },
+        {
+          "paths": [
+            "/data/home/maoxinqi/code/ngr/ss_pressure"
+          ]
+        },
+        {
+          "paths": [
+            "/data/home/maoxinqi/code/report_tools/ipstScript"
+          ]
+        },
+        {
+          "paths": [
+            "/data/home/maoxinqi/code/wepang"
+          ]
+        },
+        {
+          "paths": [
+            "/data/home/maoxinqi/code/wepang/tmp"
+          ]
+        },
+        {
+          "paths": [
+            "/root"
+          ]
+        }
+      ]
+    },
+    {
+      "host": "maoxinqi-any18.devcloud.woa.com",
+      "username": "root",
+      "port": 36000,
+      "args": [],
+      "projects": [
+        {
+          "paths": [
+            "/data/workspace/tsrobot/./"
+          ]
+        }
+      ]
+    },
+    {
+      "host": "maoxinqi-any12.devcloud.woa.com",
+      "args": [],
+      "projects": [
+        {
+          "paths": [
+            "/data/workspace/./"
+          ]
+        }
+      ]
+    }
+  ],
+  "vim_mode": true,
+  "base_keymap": "VSCode",
+  "ui_font_size": 16,
+  "buffer_font_size": 17,
+  // "buffer_font_family": null,
+  "theme": {
+    "mode": "system",
+    "light": "Catppuccin Mocha",
+    "dark": "One Dark"
+  }
+}

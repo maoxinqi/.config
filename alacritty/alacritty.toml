@@ -1,0 +1,18 @@
+[window]
+dimensions = { columns = 150, lines = 30}
+padding = {x = 4,y = 0}
+opacity = 0.9
+blur = true
+decorations = "Buttonless"
+
+[colors]
+primary = { background = "#1a1b26" }
+
+[font]
+normal = { family = "JetBrainsMonoNL Nerd Font Mono", style = "Regular" }
+bold = { family = "JetBrainsMonoNL Nerd Font Mono", style = "Bold" }
+size = 18
+
+[selection]
+save_to_clipboard = true
+
